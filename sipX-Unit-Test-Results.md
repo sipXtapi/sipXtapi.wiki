@@ -1,6 +1,13 @@
 
 # sipX unit test results
 * 2022 Jenkins CI machine currently being upgraded
+  * [sipXportLib](http://sipez.com:8082/sipX/sipXportLib_2022_stats.html)
+  * [sipXsdpLib](http://sipez.com:8082/sipX/sipXsdpLib_2022_stats.html)
+  * [sipXtackLib](http://sipez.com:8082/sipX/sipXtackLib_2022_stats.html)
+  * [sipXmediaLib](http://sipez.com:8082/sipX/sipXmediaLib_2022_stats.html)
+  * [sipXmediaAdapterLib](http://sipez.com:8082/sipX/sipXmediaAdapterLib_2022_stats.html)
+  * [sipXcallLib](http://sipez.com:8082/sipX/sipXcallLib_2022_stats.html)
+  * [sipXtapi](http://sipez.com:8082/sipX/sipXtapi_2022_stats.html)
 * 2021 (linux autotools build test results only)
   * [sipXportLib](http://sipez.com:8082/sipX/sipXportLib_2021_stats.html)
   * [sipXsdpLib](http://sipez.com:8082/sipX/sipXsdpLib_2021_stats.html)
