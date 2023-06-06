@@ -10,7 +10,7 @@
 * [7 Multi-Thread Utilities](SipXportLib_Overview#Multi-Thread-Utilities)
 * [8 Regular Expression and Parsing](SipXportLib_Overview#Regular-Expression-and-Parsing)
 * [9 Sockets](SipXportLib_Overview#Sockets)
-* [10 Date, Time and Timers](SipXportLib_Overview#Date.2C_Time-and-Timers)
+* [10 Date, Time and Timers](SipXportLib_Overview#Date-Time-and-Timers)
 * [11 Tiny XML Parser](SipXportLib_Overview#Tiny-XML-Parser)
 
 ## Overview
