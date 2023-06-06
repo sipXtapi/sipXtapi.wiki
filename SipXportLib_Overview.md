@@ -36,7 +36,32 @@ The sipXportLib provides OS layer abstraction and utilities for the rest of the 
 * [UtlSortedList](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_sorted_list.html) - sorted list container
 * [UtlSortedListIterator](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_sorted_list_iterator.html) - UtlSortedList iterator
 
+## Containables
+* [UtlBool](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_bool.html) - boolean
+* [UtlContainable](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_containable.html) - abstract containable
+* [UtlDateTime](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_date_time.html) - containable OsDateTime
+* [UtlInt](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_int.html) - integer
+* [UtlIntPtr](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_int_ptr.html) - pointer
+* [UtlLongLong](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_long_long_int.html) - double integer
+* [UtlString](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_string.html) - string
+* [UtlVoidPtr](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_void_ptr.html) - pointer (void*)
 
+## OS and File System
+
+* [OsDir](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_dir_base.html) - file directory
+* [OsEncryption](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_encryption.html) - Encryption utilities
+* [OsFile](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_file_base.html) - file system file object
+* [OsFileInfo](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_file_info_base.html) file properties
+* [OsFileIterator](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_file_iterator_base.html) - utility to iterate through files
+* [OsFileSystem](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_file_system.html) - file system object
+* [OsPath](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_path_base.html) - file system path
+* [OsProcess](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_process_base.html) - OS process, typically external to application
+* [OsProcessIterator](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_process_iterator_base.html) - OS process iterator
+* [OsProcessMgr](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_process_mgr.html) - OS process manager interface
+* [OsSharedLibMgr](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_shared_lib_mgr_base.html) - shared library loader and entry point retriever
+* [OsUtl](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_util.html) - misc. OS functions
+* [Plugin](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_plugin.html) - shared library plugin framework
+* [UtlRandom](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_random.html) - random number generator and seeding
 
 
 
