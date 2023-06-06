@@ -94,7 +94,27 @@ The sipXportLib provides OS layer abstraction and utilities for the rest of the 
 * [OsTask](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_task_base.html) - thread class with abstract run method
 * [OsWriteLock](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_write_lock.html) - single write lock
 
+## Regular Expression and Parsing
+* [RegEx](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_reg_ex.html) - regular expressions
+* [Crc32](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_crc32.html) - CRC hash calculator
+* [UtlNameValueTokenizer](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_name_value_tokenizer.html) - name value pair tokenizer/parser
+* [UtlTokenizer](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_tokenizer.html) - string tokenizer/parser
 
+## Sockets
+
+* [OsDatagramSocket](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_datagram_socket.html) - UDP socket
+* [OsMulticastSocket](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_multicast_socket.html) - multicast socket
+* [OsNatAgentTask](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_nat_agent_task.html) - NAT (STUN & TURN) client/server task
+* [OsNatConnectionSocket](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_nat_connection_socket.html) - STUN and/or TURN enabled TCP client socket
+* [OsNatDatagramSocket](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_nat_datagram_socket.html) - STUN and/or TURN enabled UDP socket
+* [OsNatServerSocket](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_nat_server_socket.html) - STUN and/or TURN enabled TCP server socket
+* [OsServerSocket](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_server_socket.html) - TCP server socket
+* [OsSocket](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_socket.html) abastract base class for sockets
+* [StunMessage](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_stun_message.html) - STUN Message
+* [TurnMessage](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_turn_message.html) - TURN Message
+* [UtlCryptoKey](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_crypto_key.html) - Abstract crypto key used with SSL/TLS and encryption
+* [UtlCryptoKeyRsa](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_crypto_key_rsa.html) - RSA crypto key
+* [UtlCryptoKeySym](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_crypto_key_sym.html) - Symmetric crypto key
 
 
 
