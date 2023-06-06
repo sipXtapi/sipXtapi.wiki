@@ -4,14 +4,14 @@
 * [1 Overview](SipXportLib_Overview#Overview)
 * [2 Containers](SipXportLib_Overview#Containers)
 * [3 Containables](SipXportLib_Overview#Containables)
-* [4 OS and File System](SipXportLib_Overview#OS_and_File_System)
+* [4 OS and File System](SipXportLib_Overview#OS-and-File-System)
 * [5 Logging](SipXportLib_Overview#Logging)
-* [6 Messages and Queues](SipXportLib_Overview#Messages_and_Queues)
-* [7 Multi-Thread Utilities](SipXportLib_Overview#Multi-Thread_Utilities)
-* [8 Regular Expression and Parsing](SipXportLib_Overview#Regular_Expression_and_Parsing)
+* [6 Messages and Queues](SipXportLib_Overview#Messages-and-Queues)
+* [7 Multi-Thread Utilities](SipXportLib_Overview#Multi-Thread-Utilities)
+* [8 Regular Expression and Parsing](SipXportLib_Overview#Regular-Expression-and-Parsing)
 * [9 Sockets](SipXportLib_Overview#Sockets)
-* [10 Date, Time and Timers](SipXportLib_Overview#Date.2C_Time_and_Timers)
-* [11 Tiny XML Parser](SipXportLib_Overview#Tiny_XML_Parser)
+* [10 Date, Time and Timers](SipXportLib_Overview#Date.2C_Time-and-Timers)
+* [11 Tiny XML Parser](SipXportLib_Overview#Tiny-XML-Parser)
 
 ## Overview
 The sipXportLib provides OS layer abstraction and utilities for the rest of the sipX libraries so that differences across OS platforms are isolated to the sipXportLib. The sipXportLib provides container and containable objects, queues, sockets, timers, threads, mutex and other common utilities used across other sipX libraries.
@@ -63,7 +63,36 @@ The sipXportLib provides OS layer abstraction and utilities for the rest of the 
 * [Plugin](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_plugin.html) - shared library plugin framework
 * [UtlRandom](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_random.html) - random number generator and seeding
 
+## Logging
+* [OsStackTraceLogger](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_stack_trace_logger.html) - logging utility to log starting and entering of scope, usually for a method
+* [OsSysLog](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_sys_log.html) - syslog like system logging
+* [UtlHistogram](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_histogram.html) - keeps histogram of data
 
+## Messages and Queues
+
+* [OsIntPtrMsg](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_int_ptr_msg.html) - message containing a pointer
+* [OsMsg](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_msg.html) - message base class
+* [OsMsgDispatcher](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_msg_dispatcher.html) - message dispatcher and queue
+* [OsMsgPool](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_msg_pool.html) pool used to minimize allocs & frees of messages
+* [OsMsgQ](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_msg_q_base.html) - message queue
+* [OsPtrMsg](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_ptr_msg.html) - pointer message (void*)
+* [OsRpcMsg](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_rpc_msg.html)
+
+## Multi-Thread Utilities
+
+* [OsBSem](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_b_sem_base.html) - Binary Semaphore
+* [OsCallback](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_callback.html) - Notification used to invoke callback
+* [OsEvent](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_event.html) - Notification used to signal between threads
+* [OsLock](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_lock.html) - thread lock
+* [OsMutex](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_mutex_base.html) - mutex
+* [OsNotification](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_notification.html) - abstract class for cross thread signaling
+* [OsQueuedEvent](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_queued_event.html) - Notification resulting in a message getting queued
+* [OsReadLock](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_read_lock.html) - read lock, allow multiple reads
+* [OsRWMutex](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_r_w_mutex_shared.html) - read/write mutex
+* [OsServerTask](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_server_task.html) - task with message queue and abstract handleMessage method
+* [OsSync](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_sync_base.html) - base implementation for synchronization objects
+* [OsTask](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_task_base.html) - thread class with abstract run method
+* [OsWriteLock](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_write_lock.html) - single write lock
 
 
 
