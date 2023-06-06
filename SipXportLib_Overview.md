@@ -116,7 +116,17 @@ The sipXportLib provides OS layer abstraction and utilities for the rest of the 
 * [UtlCryptoKeyRsa](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_crypto_key_rsa.html) - RSA crypto key
 * [UtlCryptoKeySym](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_utl_crypto_key_sym.html) - Symmetric crypto key
 
+## Date, Time and Timers
 
+* [OsDateTime](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_date_time_base.html) - date and time container
+* [OsTime](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_time.html) - time container
+* [OsTimeLog](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_time_log.html) - time snap shot logger
+* [OsTimer](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_os_timer.html) - timer
+
+## Tiny XML Parser
+
+* [TiXmlBase](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_ti_xml_base.html) Tiny XML base node class
+* [TiXmlDocument](http://sipx-build.sipez.com:8082/sipX/sipXportLib/doc/sipxportlib/class_ti_xml_document.html) - Tiny XML document
 
 
 
