@@ -4,7 +4,7 @@ We had a few setbacks due a server failure.  No data was lost, but we are workin
 * The subversion server has been fully migrated to this git repo
 * Our Jenkins CI machine has been upgraded and migrated to build off of this git repo and the unit test are running again as part of the CI for a few of the autotools platforms
 * We are working on getting a Windows node working with the Jenkins CI machine
-* Our wiki content is missing while we recover from our busted media wiki server
+* Our wiki content has finally been recovered from our busted media wiki server
 
 ## About sipXtapi
 sipXtapi is a comprehensive set of libraries and [software development kit](SipXtapi_SDK) (SDK) for SIP-based user agents (for end point and server applications). It includes SIP signaling support as well as a robust media framework ([ sipXmediaLib](SipXmediaLib_Overview)). A complete and very feature rich softphone can be built easily by adding a graphical user interface on top of sipXtapi. sipXtapi and its underlying libraries were engineered to be embedded into existing applications to add real-time communications. A vast set of operating systems are supported and new ones are easily added due to the sipXportLib abstractions. sipXtapi is appropriate for low end embedded systems, standard PCs and large scale server solutions requiring media processing.
