@@ -17,6 +17,7 @@ The original technology was donated to open source by Pingtel Corp. in March of 
 * RTP Transport over Multicast, UDP and TCP
 * STUN and TURN support
 * Support of multiple input and output devices (e.g. mics and speakers)
+* [SDES-SRTP and DTLS-SRTP](srtp) support
 
 (see [sipXmediaLib](SipXmediaLib_Overview) for details)
 
