@@ -1,5 +1,3 @@
-# ICE-Lite Support (WebRTC Interop)
-
 **ICE-lite** (RFC 8445 §2.7 / RFC 5245 §2.7) was designed to be used by server-side
 applications that have a permanent, predictable public IP address and do not require
 complex NAT (Network Address Translation) traversal.
